@@ -1,5 +1,5 @@
 <h1 align="center">📊 Data Analyst Portfolio - Taarushi</h1>
-## 🔥 Highlights
+  🔥 Highlights
 - 📂 Collection of my best data projects
 - 📊 Showcases Python, SQL, Power BI skills
 - 🚀 Designed for recruiter visibility
